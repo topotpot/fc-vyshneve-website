@@ -1,0 +1,59 @@
+# ── Backend (деплоїться окремо на Render, у фронт-репо не потрібен) ─
+cms-app/
+fc-vyshneve-cms/
+cms/
+
+# ── Node / Build ─────────────────────────────────────────────────
+node_modules/
+.next/
+out/
+dist/
+build/
+.turbo/
+.parcel-cache/
+
+# ── Strapi runtime (на випадок якщо backend все ж скопійовано) ───
+.tmp/
+.cache/
+.strapi/
+.strapi-updater.json
+exports/
+public/uploads/
+
+# ── Secrets ──────────────────────────────────────────────────────
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+
+# ── Vercel ───────────────────────────────────────────────────────
+.vercel/
+
+# ── Local seed / dev state ───────────────────────────────────────
+.fcv-seed-state.json
+scripts/.fcv-seed-state.json
+
+# ── Editor / IDE / OS ────────────────────────────────────────────
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ─────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── Local dev tooling / persistent (не для production) ───────────
+pr/
+claude code strart pr/
+.claude/
